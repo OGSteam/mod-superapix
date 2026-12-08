@@ -28,7 +28,7 @@ define("CST_PLAYERS_RANK_MILITARY", "https://s{uni}-{pays}.ogame.gameforge.com/a
 define("CST_PLAYERS_RANK_MILITARY_BUILT", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=1&type=5");
 define("CST_PLAYERS_RANK_MILITARY_DESTROYED", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=1&type=6");
 define("CST_PLAYERS_RANK_MILITARY_LOST", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=1&type=4");
-define("CST_PLAYERS_RANK_MILITARY_HONNOR", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=1&type=7");
+define("CST_PLAYERS_RANK_MILITARY_HONOR", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=1&type=7");
 
 //classement alliance
 define("CST_ALLIANCES_RANK_POINTS", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=0");
@@ -38,7 +38,7 @@ define("CST_ALLIANCES_RANK_MILITARY", "https://s{uni}-{pays}.ogame.gameforge.com
 define("CST_ALLIANCES_RANK_MILITARY_BUILT", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=5");
 define("CST_ALLIANCES_RANK_MILITARY_DESTROYED", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=6");
 define("CST_ALLIANCES_RANK_MILITARY_LOST", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=4");
-define("CST_ALLIANCES_RANK_MILITARY_HONNOR", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=7");
+define("CST_ALLIANCES_RANK_MILITARY_HONOR", "https://s{uni}-{pays}.ogame.gameforge.com/api/highscore.xml?category=2&type=7");
 
 function uni_replace($string)
 {
@@ -82,7 +82,7 @@ function constante_array_rank_alliance() {
         "CST_ALLIANCES_RANK_MILITARY_BUILT" => CST_ALLIANCES_RANK_MILITARY_BUILT,
         "CST_ALLIANCES_RANK_MILITARY_DESTROYED" => CST_ALLIANCES_RANK_MILITARY_DESTROYED,
         "CST_ALLIANCES_RANK_MILITARY_LOST" => CST_ALLIANCES_RANK_MILITARY_LOST,
-        "CST_ALLIANCES_RANK_MILITARY_HONNOR" => CST_ALLIANCES_RANK_MILITARY_HONNOR,
+        "CST_ALLIANCES_RANK_MILITARY_HONOR" => CST_ALLIANCES_RANK_MILITARY_HONOR,
     ];
 }
 
@@ -100,7 +100,7 @@ function constante_array_rank_player() {
         "CST_PLAYERS_RANK_MILITARY_BUILT" => CST_PLAYERS_RANK_MILITARY_BUILT,
         "CST_PLAYERS_RANK_MILITARY_DESTROYED" => CST_PLAYERS_RANK_MILITARY_DESTROYED,
         "CST_PLAYERS_RANK_MILITARY_LOST" => CST_PLAYERS_RANK_MILITARY_LOST,
-        "CST_PLAYERS_RANK_MILITARY_HONNOR" => CST_PLAYERS_RANK_MILITARY_HONNOR,
+        "CST_PLAYERS_RANK_MILITARY_HONOR" => CST_PLAYERS_RANK_MILITARY_HONOR,
     ];
 }
 
