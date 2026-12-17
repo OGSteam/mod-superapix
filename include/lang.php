@@ -37,14 +37,14 @@ function variable_lang()
     $lang['CST_ALLIANCES_RANK_MILITARY_BUILT'] = "Classement Alliance Mil. construit";
     $lang['CST_ALLIANCES_RANK_MILITARY_LOST'] = "Classement Alliance Mil. perdu";
     $lang['CST_ALLIANCES_RANK_MILITARY_DESTROYED'] = "Classement Alliance Mil. d&eacute;truit";
-    $lang['CST_ALLIANCES_RANK_MILITARY_HONNOR'] = "Classement Alliance Mil. honneur";
+    $lang['CST_ALLIANCES_RANK_MILITARY_HONOR'] = "Classement Alliance Mil. honneur";
     $lang['CST_PLAYERS_RANK_POINTS'] = "Classement Joueur G&eacute;n&eacute;ral";
     $lang['CST_PLAYERS_RANK_ECO'] = "Classement Joueur Economique";
     $lang['CST_PLAYERS_RANK_MILITARY'] = "Classement Joueur Militaire";
     $lang['CST_PLAYERS_RANK_TECHNOLOGY'] = "Classement Joueur Recherche";
     $lang['CST_PLAYERS_RANK_MILITARY_BUILT'] = "Classement Joueur Mil. construit";
     $lang['CST_PLAYERS_RANK_MILITARY_DESTROYED'] = "Classement Joueur Mil. perdu";
-    $lang['CST_PLAYERS_RANK_MILITARY_HONNOR'] = "Classement Joueur Mil. d&eacute;truit";
+    $lang['CST_PLAYERS_RANK_MILITARY_HONOR'] = "Classement Joueur Mil. d&eacute;truit";
     $lang['CST_PLAYERS_RANK_MILITARY_LOST'] = "Classement Joueur Mil. honneur";
     $lang['CST_UNIVERSE'] = "Galaxie ";
 

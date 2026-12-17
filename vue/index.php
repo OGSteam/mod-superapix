@@ -46,7 +46,7 @@ $uIdSuperapix = spaModId();
 <div class="og-msg ">
     <h3 class="og-title">Mod Superapix</h3>
     <p class="og-content">Superapix est un mod Ogspy permettant de mettre à jour depuis l'api XML d'ogame</p>
-    <p class="og-content">Celui ci est maintenant profilé pour automatiquement se mettre à jour sans actions utilisateurs </p>
+    <p class="og-content">Celui-ci est maintenant profilé pour automatiquement se mettre à jour sans actions utilisateurs </p>
 </div>
 
 
@@ -75,7 +75,7 @@ $uIdSuperapix = spaModId();
 
     </div>
 -->
-    <table class="og-table ">
+    <table class="og-table">
         <tbody>
             <tr>
                 <td>

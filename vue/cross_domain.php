@@ -56,8 +56,8 @@ switch ($pub_url) {
     case "CST_PLAYERS_RANK_MILITARY_LOST":
         $url = CST_PLAYERS_RANK_MILITARY_LOST;
         break;
-    case "CST_PLAYERS_RANK_MILITARY_HONNOR":
-        $url = CST_PLAYERS_RANK_MILITARY_HONNOR;
+    case "CST_PLAYERS_RANK_MILITARY_HONOR":
+        $url = CST_PLAYERS_RANK_MILITARY_HONOR;
         break;
     case "CST_ALLIANCES_RANK_POINTS":
         $url = CST_ALLIANCES_RANK_POINTS;
@@ -80,8 +80,8 @@ switch ($pub_url) {
     case "CST_ALLIANCES_RANK_MILITARY_LOST":
         $url = CST_ALLIANCES_RANK_MILITARY_LOST;
         break;
-    case "CST_ALLIANCES_RANK_MILITARY_HONNOR":
-        $url = CST_ALLIANCES_RANK_MILITARY_HONNOR;
+    case "CST_ALLIANCES_RANK_MILITARY_HONOR":
+        $url = CST_ALLIANCES_RANK_MILITARY_HONOR;
         break;
 }
 
@@ -92,4 +92,3 @@ copy($url, MOD_ROOT_XML . $pub_url . '.xml');
 if (!file_exists(MOD_ROOT_XML . $pub_url . '.xml')) {
     stream_copy($url, MOD_ROOT_XML . $pub_url . '.xml'); // xcopy buggant ...
 }
-

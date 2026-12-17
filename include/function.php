@@ -79,7 +79,7 @@ function _is_out_of_date($type, $origin)
         "CST_PLAYERS_RANK_MILITARY_BUILT" => "8",
         "CST_PLAYERS_RANK_MILITARY_DESTROYED" => "8",
         "CST_PLAYERS_RANK_MILITARY_LOST" => "8",
-        "CST_PLAYERS_RANK_MILITARY_HONNOR" => "8",
+        "CST_PLAYERS_RANK_MILITARY_HONOR" => "8",
         "CST_ALLIANCES_RANK_POINTS" => "8",
         "CST_ALLIANCES_RANK_ECO" => "8",
         "CST_ALLIANCES_RANK_TECHNOLOGY" => "8",
@@ -87,7 +87,7 @@ function _is_out_of_date($type, $origin)
         "CST_ALLIANCES_RANK_MILITARY_BUILT" => "8",
         "CST_ALLIANCES_RANK_MILITARY_DESTROYED" => "8",
         "CST_ALLIANCES_RANK_MILITARY_LOST" => "8",
-        "CST_ALLIANCES_RANK_MILITARY_HONNOR" => "8",
+        "CST_ALLIANCES_RANK_MILITARY_HONOR" => "8",
         "CST_UNIVERSE" => "168", // modif suite a maj api ogame a tester ... ( pas d editeur sur pc pour le moment )
         "CST_SERVERDATA" => "168" // constante univers, pas de modif reguliere, on met comme uni sur une semaine
     );
@@ -390,7 +390,7 @@ function traitement_universe($value)
     //$sql .= "  U.player_id   = T.id_player  ,  U.ally_id   = P.id_ally , U.moon = T.moon , U.name = T.name_planete  , U.ally = A.tag , U.player = P.name_player , U.status = P.status   , U.last_update = T.datadate   , U.last_update_user_id = T.sender_id  ";
    // $sql .= "  U.moon = T.moon , U.name = T.name_planete  , U.ally = A.tag , U.player = P.name_player , U.status = P.status   , U.last_update = T.datadate   , U.last_update_user_id = T.sender_id  ";
     $sql .= " U.moon = T.moon , U.player_id = T.id_player , U.ally_id = P.id_ally , U.name = T.name_planete  , U.ally = A.tag , U.player = P.name_player , U.status = P.status   , U.last_update = T.datadate, U.last_update_user_id = T.sender_id  ";
-   
+
     $sql .= " WHERE  ";
     $sql .= "  U.last_update <= T.datadate "; // <= pour permettre d ecraser la derniere importation si plantage de la derniere
 
@@ -612,7 +612,7 @@ function find_table_rank_alliance($type)
         "CST_ALLIANCES_RANK_MILITARY_BUILT" => TABLE_RANK_ALLY_MILITARY_BUILT,
         "CST_ALLIANCES_RANK_MILITARY_DESTROYED" => TABLE_RANK_ALLY_MILITARY_DESTRUCT,
         "CST_ALLIANCES_RANK_MILITARY_LOST" => TABLE_RANK_ALLY_MILITARY_LOOSE,
-        "CST_ALLIANCES_RANK_MILITARY_HONNOR" => TABLE_RANK_ALLY_HONOR,
+        "CST_ALLIANCES_RANK_MILITARY_HONOR" => TABLE_RANK_ALLY_HONOR,
     );
     $retour = $tab[$type];
     return $retour;
@@ -685,7 +685,7 @@ function find_table_rank_player($type)
         "CST_PLAYERS_RANK_MILITARY_BUILT" => TABLE_RANK_PLAYER_MILITARY_BUILT,
         "CST_PLAYERS_RANK_MILITARY_DESTROYED" => TABLE_RANK_PLAYER_MILITARY_DESTRUCT,
         "CST_PLAYERS_RANK_MILITARY_LOST" => TABLE_RANK_PLAYER_MILITARY_LOOSE,
-        "CST_PLAYERS_RANK_MILITARY_HONNOR" => TABLE_RANK_PLAYER_HONOR,
+        "CST_PLAYERS_RANK_MILITARY_HONOR" => TABLE_RANK_PLAYER_HONOR,
     );
     $retour = $tab[$type];
     return $retour;
@@ -781,5 +781,3 @@ function fileInfoExist($sUri)
 
     return false;
 }
-
-
