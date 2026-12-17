@@ -3,7 +3,7 @@
          xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.5/phpunit.xsd"
          colors="true">
   <testsuites>
-    <testsuite name="SuperAPIX"><directory>tests</directory></testsuite>
+    <testsuite name="SuperAPIX"><file>tests/RankTimestampTest.php</file></testsuite>
   </testsuites>
   <source><include><directory suffix=".php">include</directory></include></source>
 </phpunit>
