@@ -1,7 +1,7 @@
 # ignore all XML
 *.xml
 !/phpunit.xml
-/vendor/
+/tests/vendor/
 /coverage.xml
 /.phpunit.cache/
 /.phpunit.result.cache
